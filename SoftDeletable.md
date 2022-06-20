@@ -1,4 +1,4 @@
-### Create migration
+### Create Migration
 
 ```sh
 bin/rails generate migration AddDeletedAtToUsers deleted_at:datetime:index
