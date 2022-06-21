@@ -1,4 +1,7 @@
-Add the following line to your Gemfile:
+Add this line to your application's Gemfile:
 
-gem 'flatirons-saas'
-Then run bundle install
+```ruby
+gem "flatirons-saas"
+```
+
+Then run `bundle install`
