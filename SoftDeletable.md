@@ -12,7 +12,7 @@ class User < ActiveRecord::Base
 end
 ```
 
-### Scopes Available
+### Available Scopes
 
 SoftDeletable provides the following scopes:
 
@@ -33,7 +33,7 @@ User.only_deleted # retrieves only the deleted records
 User.with_deleted # retrieves all records, deleted or not
 ```
 
-### Methods Available
+### Available Methods
 
 ```ruby
 user = User.first
@@ -51,7 +51,7 @@ user.soft_destroy(recursive: false)
 user.soft_recovery(recursive: false)
 ```
 
-### Callbacks Available
+### Available Callbacks
 
 ```ruby
 before_soft_restore :my_before_soft_restore
