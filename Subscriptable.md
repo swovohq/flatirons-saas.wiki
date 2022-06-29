@@ -3,7 +3,7 @@ This concern generates a new model with the Stripe Subscription behavior, or add
 ### Create Migration/Model
 
 ```sh
-bin/rails generate flatirons:saas:subscriptable ModelName
+bin/rails generate subscriptable ModelName
 ```
 
 ### Enable Subscriptable
