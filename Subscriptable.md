@@ -17,7 +17,7 @@ end
 ### Available attributes
 
 The subscriptable concern adds the following attribute to your model:
-- `, presence: true, uniqueness: true`
+- stripe_customer_id
 
 ### Available Relationships
 
