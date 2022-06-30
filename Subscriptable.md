@@ -16,7 +16,7 @@ end
 
 ### Available attributes
 
-The subscriptable concern adds the following attribute to your model:
+The subscriptable generator adds the following attribute to your model:
 - stripe_customer_id
 
 ### Available Relationships
