@@ -1,5 +1,3 @@
-
-### Subscription
 The Subscription model stores all subscriptions created on Stripe and relates it to the subscriptable concern.
 
 ```ruby
