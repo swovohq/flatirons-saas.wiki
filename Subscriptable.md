@@ -2,6 +2,7 @@ This concern generates a new model with the Stripe Subscription behavior, or add
 
 ### Getting Started
 
+First we need to configure our models and then we will need to setup the routes to the model.
 
 #### Create Migration/Model
 
