@@ -1,6 +1,4 @@
-This concern generates a new model with the Stripe Subscription behavior, or adds this behavior to an existing model.
-
-Also, this concern takes care of customer creation on Stripe.
+This concern generates a new model with the Stripe Subscription behavior, or adds this behavior to an existing model and takes care of customer creation on Stripe.
 
 ### Getting Started
 
