@@ -4,7 +4,7 @@ Here you can generate a new model with the Stripe subscription behavior or add 
 
 ### Getting Started
 
-First we need to configure our models and then you will need to setup the [routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription-Routes) to the model.
+First you need to configure the model and then you will be able to setup the [routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription-Routes) to the model.
 
 #### Create Migration/Model
 
