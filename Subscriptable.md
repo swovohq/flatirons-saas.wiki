@@ -1,8 +1,10 @@
-This concern generates a new model with the Stripe Subscription behavior, or adds this behavior to an existing model and takes care of customer creation on Stripe.
+This concern takes care of customer creation on Stripe and relates your model with the subscriptions.
+
+Here you can generate a new model with the Stripe subscription behavior or add this behavior to an existing model.
 
 ### Getting Started
 
-First we need to configure our models and then we will need to setup the [routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription-Routes) to the model.
+First we need to configure our models and then you will need to setup the [routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription-Routes) to the model.
 
 #### Create Migration/Model
 
@@ -25,7 +27,7 @@ The subscriptable method:
 
 #### Available attributes
 
-The subscriptable generator adds the following attribute to your model:
+The `subscriptable` generator adds the following attribute to your model:
 - `stripe_customer_id`
 
 #### How to customize the customer attributes
@@ -51,7 +53,7 @@ after_stripe_customer_deletion # After the customer deletion
 
 #### Available Relationships
 
-The subscriptable concern adds a has_many subscriptions relationship:
+The `subscriptable` concern adds a has_many subscriptions relationship:
 
 ```ruby
 User.first.subscriptions # user subscriptions
