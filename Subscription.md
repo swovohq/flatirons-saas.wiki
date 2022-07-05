@@ -1,4 +1,4 @@
-The Subscription model stores all subscriptions created on Stripe and relates it to the subscriptable concern.
+The `Subscription` model stores all subscriptions created on Stripe and relates it to the `subscriptable` concern.
 
 ```ruby
 Flatirons::Saas::Subscription
@@ -19,7 +19,7 @@ The subscription adds the following validations:
 
 #### Available Relationships
 
-The subscription model belongs to the subscriptable
+The subscription model belongs to the `subscriptable`
 
 ```ruby
 Flatirons::Saas::Subscription.first.subscriptable
