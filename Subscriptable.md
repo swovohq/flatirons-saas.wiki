@@ -2,8 +2,6 @@ This concern takes care of customer creation on Stripe and relates your model wi
 
 Here you can generate a new model with the Stripe subscription behavior or add this behavior to an existing model.
 
-### Getting Started
-
 First you need to configure the model and then you will be able to setup the [routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription-Routes) to the model.
 
 #### Create Migration/Model
