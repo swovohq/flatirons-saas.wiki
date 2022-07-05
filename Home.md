@@ -19,4 +19,5 @@ You may now continue with:
 - [Productable](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Productable) - Product/Plan Management
 - [Subscriptable](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscriptable) - Customer and Subscription Relationship
 - [Subscription](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription) - Subscription Model
+- [Subscription Routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription-Routes) - Subscription Routes
 - [SoftDeletable](https://github.com/flatironsdevelopment/flatirons-saas/wiki/SoftDeletable)
