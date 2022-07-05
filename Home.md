@@ -17,7 +17,7 @@ Now you need to run `rails g flatirons:install`.
 You may now continue with:
 
 - [Productable](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Productable) - Product/Plan Management
-- [Subscriptable](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscriptable) - Customer and Subscription Relationship
+- [Subscriptable](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscriptable) - Customer Management and Subscription Relationship
 - [Subscription](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription) - Subscription Model
-- [Subscription Routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription-Routes) - Subscription Routes
-- [SoftDeletable](https://github.com/flatironsdevelopment/flatirons-saas/wiki/SoftDeletable)
+- [Subscription Routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription-Routes) - Subscription Routes for a subscriptable
+- [SoftDeletable](https://github.com/flatironsdevelopment/flatirons-saas/wiki/SoftDeletable) - Soft Deletable Concern
