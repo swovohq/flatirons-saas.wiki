@@ -8,7 +8,7 @@ First you need to configure the model and then you will be able to setup the [ro
 
 #### Create Migration/Model
 
-```sh
+```bash
 bin/rails generate subscriptable ModelName
 ```
 
