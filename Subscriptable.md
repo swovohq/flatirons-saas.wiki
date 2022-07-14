@@ -3,7 +3,7 @@ Additionally takes care to relate your model with stripe payment methods.
 
 Here you can generate a new model with the Stripe subscription behavior or add this behavior to an existing model.
 
-First you need to configure the model and then you will be able to setup the [routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription-Routes) to the model.
+First you need to configure the model and then you will be able to setup the [routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscriptions-and-Payment-Methods-Routes) to the model.
 
 #### Create Migration/Model
 
