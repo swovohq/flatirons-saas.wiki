@@ -38,7 +38,7 @@ You can override the following methods in order to customize your Stripe custome
 
 More attributes you can go over: [Stripe Customer Doc](https://stripe.com/docs/api/customers/create?lang=ruby)
 
-### Payment Methods
+#### Payment Methods
 You can attach or retrieve payment methods.
 
 ```ruby
