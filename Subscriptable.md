@@ -1,4 +1,5 @@
 This concern takes care of customer creation on Stripe and relates your model with the subscriptions.
+Additionally takes care to relate your model with payment methods.
 
 Here you can generate a new model with the Stripe subscription behavior or add this behavior to an existing model.
 
@@ -37,6 +38,22 @@ You can override the following methods in order to customize your Stripe custome
 
 More attributes you can go over: [Stripe Customer Doc](https://stripe.com/docs/api/customers/create?lang=ruby)
 
+#### Available Relationships
+
+The `subscriptable` concern adds a has_many subscriptions relationship:
+
+```ruby
+User.first.subscriptions # user subscriptions
+```
+
+### Available Methods
+
+```ruby
+user = User.first
+payment_method = user.attach_payment_method(payment_method_id, set_as_default: false) # attach a new payment method
+payment_methods = user.payment_methods # retrieve all payment methods
+```
+
 #### Available Callbacks
 
 ```ruby
@@ -47,12 +64,4 @@ after_stripe_customer_creation # After the customer creation
 before_stripe_customer_deletion # Before the customer deletion
 around_stripe_customer_deletion # Around the customer deletion
 after_stripe_customer_deletion # After the customer deletion
-```
-
-#### Available Relationships
-
-The `subscriptable` concern adds a has_many subscriptions relationship:
-
-```ruby
-User.first.subscriptions # user subscriptions
 ```
