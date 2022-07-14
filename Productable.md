@@ -70,3 +70,15 @@ end
 
 The productable method:
 - `delete_product_on_destroy` default to `false`, destroy the product on stripe when the model is deleted
+
+#### Available Callbacks
+
+```ruby
+before_stripe_product_creation # Before the product creation
+around_stripe_product_creation # Around the product creation
+after_stripe_product_creation # After the product creation
+
+before_stripe_product_deletion # Before the product deletion
+around_stripe_product_deletion # Around the product deletion
+after_stripe_product_deletion # After the product deletion
+```
