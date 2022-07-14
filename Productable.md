@@ -15,7 +15,7 @@ This model includes the `productable` concern and has two attributes:
 
 ### Produtable Concern
 
-When a productable model was created it also creates the product on Stripe.
+When a productable model is created, it also creates the product on Stripe.
 
 #### Available attributes
 
