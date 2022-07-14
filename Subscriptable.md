@@ -38,21 +38,15 @@ You can override the following methods in order to customize your Stripe custome
 
 More attributes you can go over: [Stripe Customer Doc](https://stripe.com/docs/api/customers/create?lang=ruby)
 
-#### Available Relationships
-
-The `subscriptable` concern adds a has_many subscriptions relationship:
-
-```ruby
-User.first.subscriptions # user subscriptions
-```
-
-### Available Methods
+### Payment Methods
+You can attach or retrieve payment methods.
 
 ```ruby
 user = User.first
 payment_method = user.attach_payment_method(payment_method_id, set_as_default: false) # attach a new payment method
 payment_methods = user.payment_methods # retrieve all payment methods
 ```
+
 
 #### Available Callbacks
 
