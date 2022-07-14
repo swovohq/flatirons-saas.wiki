@@ -5,6 +5,10 @@ Here you can generate a new model with the Stripe subscription behavior or add 
 
 First you need to configure the model and then you will be able to setup the [routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscriptions-and-Payment-Methods-Routes) to the model.
 
+### Subscriptable Concern
+
+When a subscriptable model was created it also creates the customer on Stripe.
+
 #### Create Migration/Model
 
 ```ruby
