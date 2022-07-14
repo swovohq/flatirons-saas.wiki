@@ -7,7 +7,7 @@ First you need to configure the model and then you will be able to setup the [ro
 
 ### Subscriptable Concern
 
-When a subscriptable model was created it also creates the customer on Stripe.
+When a subscriptable model is created, it also creates the customer on Stripe.
 
 #### Create Migration/Model
 
