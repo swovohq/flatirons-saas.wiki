@@ -17,7 +17,7 @@ This model includes the `productable` concern and has two attributes:
 
 When a productable model was created it also creates the product on Stripe.
 
-### Available attributes
+#### Available attributes
 
 The productable concern requires/provides the following attributes to your model:
 
@@ -35,16 +35,18 @@ You can override the following methods in order to customize your Stripe product
 
 More attributes you can go over: [Stripe Customer Doc](https://stripe.com/docs/api/products/create?lang=ruby)
 
-### Prices
+#### Prices
 You can create or retrieve prices.
 
 ```ruby
 # On this example we'll use our Flatirons::Saas::Product model
 
 product = Flatirons::Saas::Product.first
-price = product.create_price() # create a new price
+price = product.create_price(unit_amount: 1099, currency: 'usd', recurring_interval: 'month', extra_fields: {}) # create a new price
 prices = product.prices # retrieve all prices
 ```
+
+More attributes you can go over: [Stripe Price Doc](https://stripe.com/docs/api/prices/create?lang=ruby)
 
 ### Creating your own productable model
 
