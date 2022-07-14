@@ -20,5 +20,5 @@ You may now continue with:
 - [Product Routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Product-Routes) - Product Routes
 - [Subscriptable](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscriptable) - Customer/Payment Method/Subscription Management
 - [Subscription](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription) - Subscription Model
-- [Subscription Routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription-Routes) - Subscription and Payment Method Routes for a subscriptable
+- [Subscription Routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscription-Routes) - Subscription/Payment Methods Routes for subscriptable
 - [SoftDeletable](https://github.com/flatironsdevelopment/flatirons-saas/wiki/SoftDeletable) - Soft Deletable Concern
