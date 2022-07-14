@@ -1,5 +1,5 @@
-This concern takes care of customer creation on Stripe and relates your model with the subscriptions.
-Additionally takes care to relate your model with payment methods.
+This concern takes care of customer creation on Stripe and relates your model with subscriptions.
+Additionally takes care to relate your model with stripe payment methods.
 
 Here you can generate a new model with the Stripe subscription behavior or add this behavior to an existing model.
 
