@@ -1,21 +1,70 @@
-This concern generates a new model with the Stripe Product behavior, or adds this behavior to an existing model.  
+This concern takes care of production creation on Stripe. Additionally takes care to relate your model with stripe prices.
 
-### Create Migration/Model
+By default, we provide a productable model `Flatirons::Saas::Product` you can use it or you can generate your own productable model.
 
-```sh
-bin/rails generate productable ModelName
-```
+If you'll use our product model you are able to setup the [routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Product-Routes) to the model.
 
-### Enable Productable
+### Flatirons::Saas::Product
+
+You can use the `Flatirons::Saas::Product` model to easy going.
+
+This model includes the `productable` concern and has two attributes:
+
+- `name` required, the product name
+- `description` optional, the production description
+
+### Produtable Concern
+
+When a productable model was created it also creates the product on Stripe.
+
+### Available attributes
+
+The productable concern requires/provides the following attributes to your model:
+
+- `name` The product name
+- `stripe_product_id` Stripe Product ID
+
+**Note:** The `name` attribute can be optional if you override the `stripe_product_name` method.
+
+#### How to customize the product attributes
+
+You can override the following methods in order to customize your Stripe product attributes:
+
+- `stripe_product_name` default to `:name` attribute
+- `stripe_product_attrs` default to empty hash `{}`
+
+More attributes you can go over: [Stripe Customer Doc](https://stripe.com/docs/api/products/create?lang=ruby)
+
+### Prices
+You can create or retrieve prices.
 
 ```ruby
-class Product < ActiveRecord::Base
+# On this example we'll use our Flatirons::Saas::Product model
+
+product = Flatirons::Saas::Product.first
+price = product.create_price() # create a new price
+prices = product.prices # retrieve all prices
+```
+
+### Creating your own productable model
+
+Here you can generate a new model with the Stripe productable behavior or add this behavior to an existing model.
+
+#### Create Migration/Model
+
+```sh
+bin/rails generate productable MyProduct
+```
+
+#### Enable Productable
+
+```ruby
+class MyProduct < ActiveRecord::Base
   productable
 end
 ```
 
-### Available Validations
+#### Available options
 
-The productable concern adds the following validations (required by the Stripe API):
-- name
-
+The productable method:
+- `delete_product_on_destroy` default to `false`, destroy the product on stripe when the model is deleted
