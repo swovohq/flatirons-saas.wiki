@@ -47,6 +47,13 @@ payment_method = user.attach_payment_method(payment_method_id, set_as_default: f
 payment_methods = user.payment_methods # retrieve all payment methods
 ```
 
+#### Available Relationships
+
+The `subscriptable` concern adds a has_many subscriptions relationship:
+
+```ruby
+User.first.subscriptions # user subscriptions
+```
 
 #### Available Callbacks
 
