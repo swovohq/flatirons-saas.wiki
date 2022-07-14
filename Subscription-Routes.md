@@ -2,7 +2,7 @@ Here you will see how to setup CRUD routes to subscriptions.
 
 #### subscription_for
 
-`subscription_for` method for routes. This method is responsible to generate all needed routes for subscription.
+`subscription_for` method for routes. This method is responsible to generate all needed routes for subscription and payment methods.
 
 #### Devise integration
 
@@ -21,12 +21,16 @@ subscription_for :users
 
 This method is going to look inside your `User` model and create the needed routes:
 
-```ruby
+```
 # Subscription routes for authenticated resource (default)
-user_subscriptions GET    /users/subscriptions             {controller:"flatirons/saas/subscriptions", action:"index"}
-user_subscriptions GET    /users/subscriptions/:id         {controller:"flatirons/saas/subscriptions", action:"show"}
-user_subscriptions POST   /users/subscriptions             {controller:"flatirons/saas/subscriptions", action:"create"}
-user_subscriptions PUT    /users/subscriptions/:id         {controller:"flatirons/saas/subscriptions", action:"update"}
+GET    /users/subscriptions             flatirons/saas/subscriptions#index
+POST   /users/subscriptions             flatirons/saas/subscriptions#create
+PATCH  /users/subscriptions/:id         flatirons/saas/subscriptions#update
+PUT    /users/subscriptions/:id         flatirons/saas/subscriptions#update
+
+# Payment methods routes for authenticated resource (default)
+GET    /users/payment_methods           flatirons/saas/payment_methods#index
+POST   /users/payment_methods           flatirons/saas/payment_methods#create
 ```
 
 #### Options
