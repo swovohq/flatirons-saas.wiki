@@ -1,9 +1,9 @@
-This concern takes care of customer creation on Stripe and relates your model with subscriptions.
-Additionally takes care to relate your model with stripe payment methods.
+This concern handles customer creation on Stripe and relates your model with subscriptions.
+It additionally relates your model with stripe payment methods.
 
 Here you can generate a new model with the Stripe subscription behavior or add this behavior to an existing model.
 
-First you need to configure the model and then you will be able to setup the [routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscriptions-and-Payment-Methods-Routes) to the model.
+First you need to configure the model and then you will be able to setup needed [routes](https://github.com/flatironsdevelopment/flatirons-saas/wiki/Subscriptions-and-Payment-Methods-Routes).
 
 ### Subscriptable Concern
 
@@ -23,27 +23,26 @@ class User < ActiveRecord::Base
 end
 ```
 
-#### Available options
+#### Available methods
 
-The subscriptable method:
 - `delete_customer_on_destroy` default to `false`, destroy the customer on stripe when the model is deleted
 
 #### Available attributes
 
-The `subscriptable` generator adds the following attribute to your model:
+The `subscriptable` generator adds the following attributes to your model:
 - `stripe_customer_id`
 
 #### How to customize the customer attributes
 
 You can override the following methods in order to customize your Stripe customer attributes:
 
-- `stripe_customer_name` default to `"#{table_name}_#{id}"`
-- `stripe_customer_attrs` default to empty hash `{}`
+- `stripe_customer_name` defaults to `"#{table_name}_#{id}"`
+- `stripe_customer_attrs` defaults to empty hash `{}`
 
 More attributes you can go over: [Stripe Customer Doc](https://stripe.com/docs/api/customers/create?lang=ruby)
 
 #### Payment Methods
-You can attach or retrieve payment methods.
+You can attach or retrieve payment methods:
 
 ```ruby
 user = User.first
@@ -53,20 +52,20 @@ payment_methods = user.payment_methods # retrieve all payment methods
 
 #### Available Relationships
 
-The `subscriptable` concern adds a has_many subscriptions relationship:
+The `subscriptable` concern adds a has_many relationship with `subscriptions`:
 
 ```ruby
-User.first.subscriptions # user subscriptions
+has_many :subscriptions, class_name: 'Flatirons::Saas::Subscription', as: :subscriptable, dependent: :destroy
 ```
 
 #### Available Callbacks
 
 ```ruby
-before_stripe_customer_creation # Before the customer creation
-around_stripe_customer_creation # Around the customer creation
-after_stripe_customer_creation # After the customer creation
+before_stripe_customer_creation # Before customer creation
+around_stripe_customer_creation # Around customer creation
+after_stripe_customer_creation # After customer creation
 
-before_stripe_customer_deletion # Before the customer deletion
-around_stripe_customer_deletion # Around the customer deletion
-after_stripe_customer_deletion # After the customer deletion
+before_stripe_customer_deletion # Before customer deletion
+around_stripe_customer_deletion # Around customer deletion
+after_stripe_customer_deletion # After customer deletion
 ```
