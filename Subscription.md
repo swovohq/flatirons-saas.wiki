@@ -1,11 +1,11 @@
-The `Subscription` model stores all subscriptions created on Stripe and relates it to the `subscriptable` concern.
+The `Subscription` model stores all subscriptions created on Stripe and relates them to the `subscriptable` concern.
 
 ```ruby
 Flatirons::Saas::Subscription
 ```
 
-#### Available enums
-The subscription model has the following enums:
+#### Available enum fields
+The subscription model has the following enum fields:
 
 ```ruby
 enum status: { active: 'active', cancelled: 'cancelled' }
@@ -13,20 +13,24 @@ enum status: { active: 'active', cancelled: 'cancelled' }
 
 #### Available Validations
 
-The subscription adds the following validations:
-- `status, presence: true, inclusion: { in: statuses }`
-- `stripe_price_id, presence: true`
+The subscription model has the following validations by default:
+```ruby 
+status, presence: true, inclusion: { in: statuses }
+stripe_price_id, presence: true
+```
 
 #### Available Relationships
 
-The subscription model belongs to the `subscriptable`
+The subscription model belongs to a `subscriptable`
 
 ```ruby
-Flatirons::Saas::Subscription.first.subscriptable
+# subscription.rb
+belongs_to :subscriptable, polymorphic: true
 ```
 
-The subscription model belongs to the `productable`
+The subscription model belongs to a `product`
 
 ```ruby
-Flatirons::Saas::Subscription.first.productable
+# subscription.rb
+belongs_to :product, polymorphic: true
 ```
