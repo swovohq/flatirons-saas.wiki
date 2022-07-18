@@ -1,4 +1,4 @@
-This concern takes care of production creation on Stripe. Additionally takes care to relate your model with stripe prices.
+This concern takes care of product creation on Stripe. Additionally takes care to relate your model with stripe prices.
 
 By default, we provide a productable model `Flatirons::Saas::Product` you can use it or you can generate your own productable model.
 
