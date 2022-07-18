@@ -1,4 +1,5 @@
 The `Subscription` model stores all subscriptions created on Stripe and relates them to the `subscriptable` concern.
+When a subscription is created/update it also perform the same action on Stripe.
 
 ```ruby
 Flatirons::Saas::Subscription
