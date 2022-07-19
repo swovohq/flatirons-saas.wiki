@@ -46,6 +46,20 @@ You can override the following methods in order to customize your Stripe custome
 - `stripe_customer_name` defaults to `:name`
 - `stripe_customer_attrs` defaults to empty hash `{}`
 
+```ruby
+class User < ActiveRecord::Base
+  subscriptable
+
+  def stripe_customer_name
+    first_name
+  end
+
+  def stripe_customer_attrs
+    { email: email, phone: phone }
+  end
+end
+```
+
 More attributes you can go over: [Stripe Customer Doc](https://stripe.com/docs/api/customers/create?lang=ruby)
 
 #### Payment Methods
