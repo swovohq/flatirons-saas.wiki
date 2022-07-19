@@ -25,7 +25,7 @@ end
 
 #### Available options
 
-- `delete_customer_on_destroy` defaults to `false`, destroy the customer on stripe when the model is deleted
+- `delete_customer_on_destroy` defaults to `false`, destroy the customer on Stripe when the model is deleted
 
 ```ruby
 class User < ActiveRecord::Base
