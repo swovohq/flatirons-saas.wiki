@@ -23,20 +23,27 @@ class User < ActiveRecord::Base
 end
 ```
 
-#### Available methods
+#### Available options
 
-- `delete_customer_on_destroy` default to `false`, destroy the customer on stripe when the model is deleted
+- `delete_customer_on_destroy` defaults to `false`, destroy the customer on stripe when the model is deleted
+
+```ruby
+class User < ActiveRecord::Base
+  subscriptable delete_customer_on_destroy: true
+end
+```
 
 #### Available attributes
 
 The `subscriptable` generator adds the following attributes to your model:
 - `stripe_customer_id`
+- `name` you can customize the customer name using the `stripe_customer_name` method.
 
 #### How to customize the customer attributes
 
 You can override the following methods in order to customize your Stripe customer attributes:
 
-- `stripe_customer_name` defaults to `"#{table_name}_#{id}"`
+- `stripe_customer_name` defaults to `:name`
 - `stripe_customer_attrs` defaults to empty hash `{}`
 
 More attributes you can go over: [Stripe Customer Doc](https://stripe.com/docs/api/customers/create?lang=ruby)
